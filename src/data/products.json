@@ -1,0 +1,934 @@
+[
+  {
+    "id": "steam-wallet-us",
+    "slug": "steam-wallet-us",
+    "category": "game-cards",
+    "name": "بطاقة ستيم أمريكية",
+    "nameEn": "Steam Wallet Card (US)",
+    "shortDesc": "رصيد محفظة Steam بالدولار لشراء الألعاب والإضافات.",
+    "description": "كود رصيد رسمي لمحفظة Steam بالدولار الأمريكي. يُضاف الرصيد إلى محفظة حسابك ويمكن استخدامه لشراء الألعاب والإضافات وعناصر السوق.",
+    "keywords": [
+      "ستيم",
+      "steam",
+      "wallet",
+      "محفظة",
+      "بطاقة"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "notes": [
+      "بطاقة أمريكية: تُستخدم فقط على حساب منطقته الولايات المتحدة.",
+      "الكود رقمي يُرسل على واتساب ولا يُسترد بعد التسليم."
+    ],
+    "variants": [
+      {
+        "id": "steam-5",
+        "label": "محفظة 5$",
+        "usd": 5.75
+      },
+      {
+        "id": "steam-10",
+        "label": "محفظة 10$",
+        "usd": 11.5
+      },
+      {
+        "id": "steam-25",
+        "label": "محفظة 25$",
+        "usd": 28.75
+      },
+      {
+        "id": "steam-50",
+        "label": "محفظة 50$",
+        "usd": 57.5
+      },
+      {
+        "id": "steam-100",
+        "label": "محفظة 100$",
+        "usd": 115.0
+      }
+    ],
+    "active": true,
+    "featured": true,
+    "badge": "bestseller",
+    "coverImage": "/brands/covers/steam-wallet-us.svg",
+    "iconImage": "/brands/icons/steam-wallet-us.svg"
+  },
+  {
+    "id": "playstation-us",
+    "slug": "playstation-store-us",
+    "category": "game-cards",
+    "name": "بطاقة بلايستيشن أمريكية",
+    "nameEn": "PlayStation Store Gift Card (US)",
+    "shortDesc": "رصيد PlayStation Store للألعاب والاشتراكات.",
+    "description": "كود رصيد رسمي لمتجر PlayStation الأمريكي. يُستخدم لشراء الألعاب الرقمية والإضافات واشتراكات PlayStation Plus.",
+    "keywords": [
+      "بلايستيشن",
+      "playstation",
+      "psn",
+      "ps5",
+      "ps4",
+      "بطاقة"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "notes": [
+      "بطاقة أمريكية: تُستخدم فقط على حساب منطقته الولايات المتحدة.",
+      "الكود رقمي يُرسل على واتساب ولا يُسترد بعد التسليم."
+    ],
+    "variants": [
+      {
+        "id": "psn-10",
+        "label": "بطاقة 10$",
+        "usd": 11.5
+      },
+      {
+        "id": "psn-25",
+        "label": "بطاقة 25$",
+        "usd": 28.75
+      },
+      {
+        "id": "psn-50",
+        "label": "بطاقة 50$",
+        "usd": 57.5
+      },
+      {
+        "id": "psn-75",
+        "label": "بطاقة 75$",
+        "usd": 86.25
+      }
+    ],
+    "active": true,
+    "featured": true,
+    "coverImage": "/brands/covers/playstation-us.svg",
+    "iconImage": "/brands/icons/playstation-us.svg"
+  },
+  {
+    "id": "xbox-us",
+    "slug": "xbox-gift-card-us",
+    "category": "game-cards",
+    "name": "بطاقة إكس بوكس أمريكية",
+    "nameEn": "Xbox Gift Card (US)",
+    "shortDesc": "رصيد متجر Microsoft وXbox للألعاب والاشتراكات.",
+    "description": "كود رصيد رسمي لمتجر Microsoft/Xbox الأمريكي. يُستخدم لشراء الألعاب والإضافات واشتراك Game Pass.",
+    "keywords": [
+      "اكس بوكس",
+      "xbox",
+      "microsoft",
+      "game pass",
+      "بطاقة"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "notes": [
+      "بطاقة أمريكية: تُستخدم فقط على حساب منطقته الولايات المتحدة.",
+      "الكود رقمي يُرسل على واتساب ولا يُسترد بعد التسليم."
+    ],
+    "variants": [
+      {
+        "id": "xbox-15",
+        "label": "بطاقة 15$",
+        "usd": 17.25
+      },
+      {
+        "id": "xbox-25",
+        "label": "بطاقة 25$",
+        "usd": 28.75
+      },
+      {
+        "id": "xbox-50",
+        "label": "بطاقة 50$",
+        "usd": 57.5
+      },
+      {
+        "id": "xbox-75",
+        "label": "بطاقة 75$",
+        "usd": 86.25
+      },
+      {
+        "id": "xbox-100",
+        "label": "بطاقة 100$",
+        "usd": 115.0
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/xbox-us.svg",
+    "iconImage": "/brands/icons/xbox-us.svg"
+  },
+  {
+    "id": "pubg-mobile-uc",
+    "slug": "pubg-mobile-uc",
+    "category": "game-topup",
+    "name": "شدات ببجي موبايل",
+    "nameEn": "PUBG Mobile UC",
+    "shortDesc": "شحن شدات UC مباشرة بمعرّف اللاعب.",
+    "description": "شحن شدات PUBG Mobile (النسخة العالمية) إلى حسابك عبر معرّف اللاعب (ID) فقط، دون الحاجة لكلمة السر. الكمية المكتوبة تشمل الشدات الإضافية الرسمية.",
+    "keywords": [
+      "ببجي",
+      "شدات",
+      "pubg",
+      "uc",
+      "بوبجي"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "رقم ID اللاعب من ملفك الشخصي داخل اللعبة"
+    ],
+    "notes": [
+      "للنسخة العالمية من PUBG Mobile فقط.",
+      "تأكد من صحة المعرّف؛ الشحن لا يُسترد إذا أُرسل لمعرّف خاطئ."
+    ],
+    "variants": [
+      {
+        "id": "uc-60",
+        "label": "60 UC",
+        "usd": 1.14
+      },
+      {
+        "id": "uc-325",
+        "label": "325 UC",
+        "usd": 5.74
+      },
+      {
+        "id": "uc-660",
+        "label": "660 UC",
+        "usd": 11.49
+      },
+      {
+        "id": "uc-1800",
+        "label": "1800 UC",
+        "usd": 28.74
+      },
+      {
+        "id": "uc-3850",
+        "label": "3850 UC",
+        "usd": 57.49
+      },
+      {
+        "id": "uc-8100",
+        "label": "8100 UC",
+        "usd": 114.99
+      }
+    ],
+    "active": true,
+    "featured": true,
+    "badge": "bestseller",
+    "coverImage": "/brands/covers/pubg-mobile-uc.svg",
+    "iconImage": "/brands/icons/pubg-mobile-uc.svg"
+  },
+  {
+    "id": "google-play-us",
+    "slug": "google-play-us",
+    "category": "app-stores",
+    "name": "بطاقة جوجل بلاي أمريكية",
+    "nameEn": "Google Play Gift Card (US)",
+    "shortDesc": "رصيد Google Play للتطبيقات والألعاب والاشتراكات.",
+    "description": "كود رصيد رسمي لمتجر Google Play الأمريكي. يُستخدم لشراء التطبيقات والألعاب والعناصر داخل التطبيقات والاشتراكات.",
+    "keywords": [
+      "جوجل بلاي",
+      "google play",
+      "اندرويد",
+      "بطاقة"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "notes": [
+      "بطاقة أمريكية: تُستخدم فقط على حساب منطقته الولايات المتحدة.",
+      "الكود رقمي يُرسل على واتساب ولا يُسترد بعد التسليم."
+    ],
+    "variants": [
+      {
+        "id": "gplay-10",
+        "label": "بطاقة 10$",
+        "usd": 11.5
+      },
+      {
+        "id": "gplay-25",
+        "label": "بطاقة 25$",
+        "usd": 28.75
+      },
+      {
+        "id": "gplay-50",
+        "label": "بطاقة 50$",
+        "usd": 57.5
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/google-play-us.svg",
+    "iconImage": "/brands/icons/google-play-us.svg"
+  },
+  {
+    "id": "apple-gift-card-us",
+    "slug": "apple-gift-card-us",
+    "category": "app-stores",
+    "name": "بطاقة آبل أمريكية",
+    "nameEn": "Apple Gift Card (US)",
+    "shortDesc": "رصيد App Store وiCloud وApple Music.",
+    "description": "كود رصيد رسمي من Apple للولايات المتحدة. يُضاف إلى حساب Apple ويُستخدم في App Store وiCloud+ وApple Music وغيرها.",
+    "keywords": [
+      "آبل",
+      "ايتونز",
+      "itunes",
+      "app store",
+      "apple",
+      "ايفون",
+      "بطاقة"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "notes": [
+      "بطاقة أمريكية: تُستخدم فقط على حساب منطقته الولايات المتحدة.",
+      "الكود رقمي يُرسل على واتساب ولا يُسترد بعد التسليم."
+    ],
+    "variants": [
+      {
+        "id": "apple-10",
+        "label": "بطاقة 10$",
+        "usd": 11.5
+      },
+      {
+        "id": "apple-25",
+        "label": "بطاقة 25$",
+        "usd": 28.75
+      },
+      {
+        "id": "apple-50",
+        "label": "بطاقة 50$",
+        "usd": 57.5
+      },
+      {
+        "id": "apple-100",
+        "label": "بطاقة 100$",
+        "usd": 115.0
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/apple-gift-card-us.svg",
+    "iconImage": "/brands/icons/apple-gift-card-us.svg"
+  },
+  {
+    "id": "spotify-premium-us",
+    "slug": "spotify-gift-card-us",
+    "category": "streaming",
+    "name": "بطاقة سبوتيفاي أمريكية",
+    "nameEn": "Spotify Gift Card (US)",
+    "shortDesc": "رصيد لاشتراك Spotify Premium الفردي.",
+    "description": "كود بطاقة هدايا رسمية من Spotify للولايات المتحدة. تُحوَّل قيمتها إلى أشهر من Premium الفردي بحسب سعر الاشتراك الشهري في منطقة حسابك.",
+    "keywords": [
+      "سبوتيفاي",
+      "spotify",
+      "موسيقى",
+      "premium"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "notes": [
+      "بطاقة أمريكية: تُستخدم فقط على حساب منطقته الولايات المتحدة.",
+      "تُستخدم لاشتراك Premium الفردي بسعره الكامل فقط، ولا تصلح لخطط العائلة أو الطلاب.",
+      "الكود رقمي يُرسل على واتساب ولا يُسترد بعد التسليم."
+    ],
+    "variants": [
+      {
+        "id": "spotify-10",
+        "label": "بطاقة 10$",
+        "usd": 11.5
+      },
+      {
+        "id": "spotify-30",
+        "label": "بطاقة 30$",
+        "usd": 34.5
+      },
+      {
+        "id": "spotify-60",
+        "label": "بطاقة 60$",
+        "usd": 69.0
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/spotify-premium-us.svg",
+    "iconImage": "/brands/icons/spotify-premium-us.svg"
+  },
+  {
+    "id": "chatgpt-plus",
+    "slug": "chatgpt-plus",
+    "category": "ai-tools",
+    "name": "اشتراك ChatGPT Plus",
+    "nameEn": "ChatGPT Plus",
+    "shortDesc": "اشتراك ChatGPT Plus الشهري على حسابك.",
+    "description": "ترقية حسابك في ChatGPT إلى خطة Plus لمدة شهر، بالسعر الرسمي من OpenAI مضافاً إليه عمولتنا.",
+    "keywords": [
+      "شات جي بي تي",
+      "chatgpt",
+      "openai",
+      "gpt",
+      "بلس"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "chatgpt-1m",
+        "label": "شهر واحد",
+        "usd": 23.0
+      }
+    ],
+    "active": true,
+    "featured": true,
+    "badge": "bestseller",
+    "coverImage": "/brands/covers/chatgpt-plus.svg",
+    "iconImage": "/brands/icons/chatgpt-plus.svg"
+  },
+  {
+    "id": "claude-pro",
+    "slug": "claude-pro",
+    "category": "ai-tools",
+    "name": "اشتراك Claude Pro",
+    "nameEn": "Claude Pro",
+    "shortDesc": "اشتراك Claude Pro شهري أو سنوي على حسابك.",
+    "description": "ترقية حسابك في Claude من Anthropic إلى خطة Pro، شهرياً أو سنوياً بالسعر الرسمي مضافاً إليه عمولتنا.",
+    "keywords": [
+      "كلود",
+      "claude",
+      "anthropic"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "claude-1m",
+        "label": "شهر واحد",
+        "usd": 23.0
+      },
+      {
+        "id": "claude-12m",
+        "label": "سنة كاملة",
+        "usd": 230.0
+      }
+    ],
+    "active": true,
+    "featured": true,
+    "coverImage": "/brands/covers/claude-pro.svg",
+    "iconImage": "/brands/icons/claude-pro.svg"
+  },
+  {
+    "id": "gemini-pro",
+    "slug": "google-ai-pro",
+    "category": "ai-tools",
+    "name": "اشتراك Google AI Pro (Gemini)",
+    "nameEn": "Google AI Pro",
+    "shortDesc": "Gemini Pro مع مساحة تخزين Google.",
+    "description": "اشتراك Google AI Pro الشهري على حسابك في Google: Gemini بنماذجه المتقدمة مع مساحة تخزين ومزايا Google One بحسب الخطة الرسمية.",
+    "keywords": [
+      "جيميناي",
+      "gemini",
+      "google ai pro",
+      "جوجل"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "gemini-1m",
+        "label": "شهر واحد",
+        "usd": 22.99
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/gemini-pro.svg",
+    "iconImage": "/brands/icons/gemini-pro.svg"
+  },
+  {
+    "id": "grok-cursor",
+    "slug": "grok-cursor",
+    "category": "ai-tools",
+    "name": "اشتراك Grok و Cursor (The X Subscription)",
+    "nameEn": "Grok + Cursor — The X Subscription",
+    "shortDesc": "اشتراك واحد يشمل Grok وCursor ومزايا X Premium.",
+    "description": "The X Subscription هو الاشتراك الرسمي الجديد الذي يجمع Grok وCursor وX. اختر الخطة والمدة؛ اشتراك واحد يغطي Grok وCursor معاً على نفس الحساب.",
+    "keywords": [
+      "جروك",
+      "grok",
+      "cursor",
+      "كيرسر",
+      "xai",
+      "supergrok"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "خطة Plus تشمل نماذج Grok فقط؛ نماذج الطرف الثالث داخل Cursor تُحاسب من رصيد إضافي.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "x-plus-1m",
+        "label": "Plus — شهر",
+        "usd": 9.2
+      },
+      {
+        "id": "x-plus-12m",
+        "label": "Plus — سنة",
+        "usd": 92.0
+      },
+      {
+        "id": "x-premium-1m",
+        "label": "Premium — شهر",
+        "usd": 34.5
+      },
+      {
+        "id": "x-premium-12m",
+        "label": "Premium — سنة",
+        "usd": 345.0
+      },
+      {
+        "id": "x-super-1m",
+        "label": "Super — شهر",
+        "usd": 115.0
+      },
+      {
+        "id": "x-super-12m",
+        "label": "Super — سنة",
+        "usd": 1150.0
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/grok-cursor.svg",
+    "iconImage": "/brands/icons/grok-cursor.svg"
+  },
+  {
+    "id": "replit-core",
+    "slug": "replit-core",
+    "category": "dev-tools",
+    "name": "اشتراك Replit Core",
+    "nameEn": "Replit Core",
+    "shortDesc": "برمجة ونشر التطبيقات بالذكاء الاصطناعي.",
+    "description": "خطة Replit Core على حسابك: مساحات عمل غير محدودة ورصيد 20$ للنماذج المتقدمة شهرياً بحسب الخطة الرسمية.",
+    "keywords": [
+      "ريبليت",
+      "replit"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "replit-core-1m",
+        "label": "شهر واحد",
+        "usd": 23.0
+      },
+      {
+        "id": "replit-core-12m",
+        "label": "سنة كاملة",
+        "usd": 248.4
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/replit-core.svg",
+    "iconImage": "/brands/icons/replit-core.svg"
+  },
+  {
+    "id": "lovable-pro",
+    "slug": "lovable-pro",
+    "category": "dev-tools",
+    "name": "اشتراك Lovable Pro",
+    "nameEn": "Lovable Pro",
+    "shortDesc": "بناء تطبيقات الويب بالذكاء الاصطناعي.",
+    "description": "خطة Lovable Pro الشهرية على حسابك مع 100 رصيد يتجدد كل شهر بحسب الخطة الرسمية.",
+    "keywords": [
+      "لوفابل",
+      "lovable"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "lovable-pro-1m",
+        "label": "شهر واحد — 100 رصيد",
+        "usd": 28.75
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/lovable-pro.svg",
+    "iconImage": "/brands/icons/lovable-pro.svg"
+  },
+  {
+    "id": "bolt-pro",
+    "slug": "bolt-pro",
+    "category": "dev-tools",
+    "name": "اشتراك Bolt Pro",
+    "nameEn": "Bolt.new Pro",
+    "shortDesc": "بناء التطبيقات بالذكاء الاصطناعي من المتصفح.",
+    "description": "خطة Bolt.new Pro الشهرية (بداية الخطة) على حسابك بحسب الخطة الرسمية.",
+    "keywords": [
+      "بولت",
+      "bolt",
+      "bolt.new"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "bolt-pro-1m",
+        "label": "شهر واحد",
+        "usd": 28.75
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/bolt-pro.svg",
+    "iconImage": "/brands/icons/bolt-pro.svg"
+  },
+  {
+    "id": "supabase-pro",
+    "slug": "supabase-pro",
+    "category": "dev-tools",
+    "name": "اشتراك Supabase Pro",
+    "nameEn": "Supabase Pro",
+    "shortDesc": "قاعدة بيانات وBackend لمشروعك.",
+    "description": "رسوم خطة Supabase Pro الشهرية لمنظمتك؛ تشمل مشروعاً واحداً.",
+    "keywords": [
+      "سوبابيس",
+      "supabase",
+      "database"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "الاستهلاك الإضافي والمشاريع الإضافية تُحاسب منفصلة بحسب Supabase.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "supabase-pro-1m",
+        "label": "شهر واحد",
+        "usd": 28.75
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/supabase-pro.svg",
+    "iconImage": "/brands/icons/supabase-pro.svg"
+  },
+  {
+    "id": "n8n-starter",
+    "slug": "n8n-starter",
+    "category": "dev-tools",
+    "name": "اشتراك n8n Cloud Starter",
+    "nameEn": "n8n Cloud Starter",
+    "shortDesc": "أتمتة سير العمل مستضافة لدى n8n.",
+    "description": "خطة n8n Cloud Starter السنوية: 2,500 تنفيذ شهرياً مستضافة لدى n8n. السعر الرسمي باليورو محوّل بسعر البنك المركزي الأوروبي.",
+    "keywords": [
+      "n8n",
+      "automation",
+      "أتمتة"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "n8n-starter-12m",
+        "label": "سنة كاملة",
+        "usd": 300.67
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/n8n-starter.svg",
+    "iconImage": "/brands/icons/n8n-starter.svg"
+  },
+  {
+    "id": "openart",
+    "slug": "openart",
+    "category": "creative",
+    "name": "اشتراك OpenArt",
+    "nameEn": "OpenArt",
+    "shortDesc": "توليد الصور والفيديو بالذكاء الاصطناعي.",
+    "description": "اشتراك OpenArt الشهري على حسابك بالسعر المرجعي الرسمي: Starter (4,000 رصيد)، Plus (12,000)، Pro (24,000)، Wonder (106,000).",
+    "keywords": [
+      "اوبن ارت",
+      "openart"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "openart-starter-1m",
+        "label": "Starter — شهر",
+        "usd": 16.1
+      },
+      {
+        "id": "openart-plus-1m",
+        "label": "Plus — شهر",
+        "usd": 39.1
+      },
+      {
+        "id": "openart-pro-1m",
+        "label": "Pro — شهر",
+        "usd": 64.4
+      },
+      {
+        "id": "openart-wonder-1m",
+        "label": "Wonder — شهر",
+        "usd": 276.0
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/openart.svg",
+    "iconImage": "/brands/icons/openart.svg"
+  },
+  {
+    "id": "higgsfield",
+    "slug": "higgsfield",
+    "category": "creative",
+    "name": "اشتراك Higgsfield AI",
+    "nameEn": "Higgsfield AI",
+    "shortDesc": "توليد فيديو وصور سينمائية بالذكاء الاصطناعي.",
+    "description": "اشتراك Higgsfield على حسابك. السعر الرسمي باليورو محوّل بسعر البنك المركزي الأوروبي.",
+    "keywords": [
+      "هيغزفيلد",
+      "higgsfield"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "higgs-plus-1m",
+        "label": "Plus — شهر",
+        "usd": 73.92
+      },
+      {
+        "id": "higgs-starter-12m",
+        "label": "Starter — سنة",
+        "usd": 285.64
+      },
+      {
+        "id": "higgs-plus-12m",
+        "label": "Plus — سنة",
+        "usd": 676.52
+      },
+      {
+        "id": "higgs-ultra-12m",
+        "label": "Ultra — سنة",
+        "usd": 1353.03
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/higgsfield.svg",
+    "iconImage": "/brands/icons/higgsfield.svg"
+  },
+  {
+    "id": "capcut-pro",
+    "slug": "capcut-pro",
+    "category": "creative",
+    "name": "اشتراك CapCut Pro",
+    "nameEn": "CapCut Pro",
+    "shortDesc": "مونتاج الفيديو بمزايا Pro.",
+    "description": "اشتراك CapCut Pro على حسابك شهرياً أو سنوياً بالسعر المرجعي الرسمي بالدولار.",
+    "keywords": [
+      "كاب كات",
+      "capcut",
+      "مونتاج"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "capcut-1m",
+        "label": "شهر واحد",
+        "usd": 22.99
+      },
+      {
+        "id": "capcut-12m",
+        "label": "سنة كاملة",
+        "usd": 206.99
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/capcut-pro.svg",
+    "iconImage": "/brands/icons/capcut-pro.svg"
+  },
+  {
+    "id": "nordvpn",
+    "slug": "nordvpn",
+    "category": "vpn-learning",
+    "name": "اشتراك NordVPN",
+    "nameEn": "NordVPN Basic",
+    "shortDesc": "VPN للخصوصية وحماية الاتصال.",
+    "description": "اشتراك NordVPN Basic على حسابك، شهري أو سنوي بالسعر العادي الرسمي.",
+    "keywords": [
+      "نورد",
+      "nordvpn",
+      "vpn"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "nord-1m",
+        "label": "شهر واحد",
+        "usd": 17.24
+      },
+      {
+        "id": "nord-12m",
+        "label": "سنة كاملة",
+        "usd": 159.94
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/nordvpn.svg",
+    "iconImage": "/brands/icons/nordvpn.svg"
+  },
+  {
+    "id": "expressvpn",
+    "slug": "expressvpn",
+    "category": "vpn-learning",
+    "name": "اشتراك ExpressVPN",
+    "nameEn": "ExpressVPN Basic",
+    "shortDesc": "VPN سريع لكل أجهزتك.",
+    "description": "اشتراك ExpressVPN Basic السنوي على حسابك بسعر التجديد السنوي الرسمي.",
+    "keywords": [
+      "اكسبريس",
+      "expressvpn",
+      "vpn"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "express-12m",
+        "label": "سنة كاملة",
+        "usd": 114.94
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/expressvpn.svg",
+    "iconImage": "/brands/icons/expressvpn.svg"
+  },
+  {
+    "id": "coursera-plus",
+    "slug": "coursera-plus",
+    "category": "vpn-learning",
+    "name": "اشتراك Coursera Plus",
+    "nameEn": "Coursera Plus",
+    "shortDesc": "وصول غير محدود لآلاف الدورات والشهادات.",
+    "description": "اشتراك Coursera Plus على حسابك: آلاف الدورات والشهادات المهنية من جامعات وشركات عالمية. ليست كل البرامج والدرجات مشمولة.",
+    "keywords": [
+      "كورسيرا",
+      "coursera",
+      "دورات",
+      "تعليم"
+    ],
+    "fulfillment": "manual",
+    "deliveryEta": "بعد تأكيد الدفع، خلال أوقات الدعم",
+    "requirements": [
+      "البريد الإلكتروني المسجّل في حسابك"
+    ],
+    "notes": [
+      "يُفعَّل الاشتراك على حسابك أنت؛ نتفق معك على واتساب على خطوات التفعيل.",
+      "السعر مبني على السعر الرسمي للشركة دون الضرائب؛ قد يختلف إن غيّرت الشركة أسعارها."
+    ],
+    "variants": [
+      {
+        "id": "coursera-1m",
+        "label": "شهر واحد",
+        "usd": 67.85
+      },
+      {
+        "id": "coursera-12m",
+        "label": "سنة كاملة",
+        "usd": 458.85
+      }
+    ],
+    "active": true,
+    "coverImage": "/brands/covers/coursera-plus.svg",
+    "iconImage": "/brands/icons/coursera-plus.svg"
+  }
+]

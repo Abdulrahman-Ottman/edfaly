@@ -1,0 +1,58 @@
+[
+  {
+    "id": "game-cards",
+    "name": "بطاقات الألعاب",
+    "blurb": "بطاقات رصيد رسمية لمتاجر Steam وPlayStation وXbox.",
+    "icon": "gamepad",
+    "order": 1
+  },
+  {
+    "id": "game-topup",
+    "name": "شحن الألعاب",
+    "blurb": "شحن مباشر بمعرّف اللاعب دون كلمة سر.",
+    "icon": "zap",
+    "order": 2
+  },
+  {
+    "id": "app-stores",
+    "name": "بطاقات المتاجر",
+    "blurb": "رصيد Google Play وApple للتطبيقات والاشتراكات.",
+    "icon": "gift",
+    "order": 3
+  },
+  {
+    "id": "streaming",
+    "name": "الموسيقى والبث",
+    "blurb": "بطاقات اشتراك رسمية لخدمات البث.",
+    "icon": "play",
+    "order": 4
+  },
+  {
+    "id": "ai-tools",
+    "name": "الذكاء الاصطناعي",
+    "blurb": "اشتراكات ChatGPT وClaude وGemini وGrok على حسابك.",
+    "icon": "zap",
+    "order": 5
+  },
+  {
+    "id": "dev-tools",
+    "name": "أدوات البرمجة والأتمتة",
+    "blurb": "Replit وLovable وBolt وSupabase وn8n للمطورين وروّاد الأعمال.",
+    "icon": "zap",
+    "order": 6
+  },
+  {
+    "id": "creative",
+    "name": "التصميم والمونتاج",
+    "blurb": "أدوات توليد الصور والفيديو والمونتاج.",
+    "icon": "palette",
+    "order": 7
+  },
+  {
+    "id": "vpn-learning",
+    "name": "VPN والتعلّم",
+    "blurb": "اشتراكات VPN وCoursera Plus.",
+    "icon": "gift",
+    "order": 8
+  }
+]

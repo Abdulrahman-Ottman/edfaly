@@ -1,0 +1,52 @@
+{
+  "fields": [],
+  "card": {
+    "layout": "classic",
+    "accent": "#3cf0b0",
+    "background": "#0f241f",
+    "radius": 24,
+    "padding": 24,
+    "align": "start",
+    "blocks": [
+      {
+        "id": "brand",
+        "visible": true
+      },
+      {
+        "id": "title",
+        "visible": true
+      },
+      {
+        "id": "description",
+        "visible": true
+      },
+      {
+        "id": "fields",
+        "visible": true
+      },
+      {
+        "id": "price",
+        "visible": true
+      },
+      {
+        "id": "delivery",
+        "visible": true
+      },
+      {
+        "id": "button",
+        "visible": true
+      }
+    ],
+    "imageFit": "cover",
+    "imageRatio": "landscape"
+  },
+  "designs": [],
+  "rate": {
+    "usdToSyp": 0,
+    "roundTo": 0,
+    "updatedAt": "",
+    "note": ""
+  },
+  "faq": [],
+  "paymentMethods": []
+}

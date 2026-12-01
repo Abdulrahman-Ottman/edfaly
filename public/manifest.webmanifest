@@ -1,0 +1,31 @@
+{
+  "name": "ادفعلي — منتجات رقمية بالليرة السورية",
+  "short_name": "ادفعلي",
+  "description": "بطاقات رقمية وشدات ألعاب واشتراكات رسمية من المتاجر العالمية، بالدفع المحلي بالليرة السورية. التسليم عبر واتساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1A17",
+  "theme_color": "#0A1A17",
+  "categories": [
+    "shopping",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "brand/icon-v2-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "brand/icon-v2-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

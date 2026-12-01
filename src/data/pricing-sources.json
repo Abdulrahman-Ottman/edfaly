@@ -1,0 +1,339 @@
+{
+  "_about": "مصدر الحقيقة للتسعير. السعر المعروض = السعر الرسمي للشركة × (1 + العمولة). لا تعدّل usd في products.json يدوياً؛ عدّل هنا ثم شغّل: node scripts/apply-pricing.mjs",
+  "commissionPct": 15,
+  "decidedBy": "MOUNES",
+  "decidedAt": "2026-12-01",
+  "checkedAt": "2026-12-01",
+  "products": {
+    "steam-wallet-us": {
+      "basis": "القيمة الاسمية الرسمية لبطاقة Steam الرقمية (دولار أمريكي)",
+      "source": "https://store.steampowered.com/digitalgiftcards/selectgiftcard",
+      "variants": {
+        "steam-5": 5,
+        "steam-10": 10,
+        "steam-25": 25,
+        "steam-50": 50,
+        "steam-100": 100
+      },
+      "market": [
+        {
+          "seller": "Serva",
+          "url": "https://serva-s.com/prices/steam/",
+          "checkedAt": "2026-12-01",
+          "prices": {
+            "steam-5": 6.22,
+            "steam-10": 13.55,
+            "steam-50": 59.99,
+            "steam-100": 116.1
+          }
+        }
+      ]
+    },
+    "playstation-us": {
+      "basis": "القيمة الاسمية لبطاقة PlayStation Store الأمريكية كما تُباع لدى بائع تجزئة معتمد",
+      "source": "https://www.bestbuy.com/product/sony-10-playstation-store-gift-card/JJG34YKRPQ",
+      "sources": {
+        "psn-10": "https://www.bestbuy.com/product/sony-10-playstation-store-gift-card/JJG34YKRPQ",
+        "psn-25": "https://www.bestbuy.com/product/sony-25-playstation-store-gift-card/JJG34YKRP5",
+        "psn-50": "https://www.bestbuy.com/product/sony-50-playstation-store-gift-card/JJG34YKRSR",
+        "psn-75": "https://www.bestbuy.com/product/sony-75-playstation-store-gift-card/JJG34YKRS4"
+      },
+      "variants": {
+        "psn-10": 10,
+        "psn-25": 25,
+        "psn-50": 50,
+        "psn-75": 75
+      },
+      "market": []
+    },
+    "xbox-us": {
+      "basis": "القيمة الاسمية لبطاقة Xbox الأمريكية كما تُباع لدى بائع تجزئة معتمد",
+      "source": "https://www.bestbuy.com/site/shop/xbox-gift-card",
+      "sources": {
+        "xbox-75": "https://www.walmart.com/ip/48695412",
+        "xbox-25": "https://www.bestbuy.com/product/microsoft-xbox-25-gift-card/J33V3CZ6J5"
+      },
+      "variants": {
+        "xbox-15": 15,
+        "xbox-25": 25,
+        "xbox-50": 50,
+        "xbox-75": 75,
+        "xbox-100": 100
+      },
+      "market": []
+    },
+    "google-play-us": {
+      "basis": "القيمة الاسمية لبطاقة Google Play الأمريكية كما تُباع لدى بائع تجزئة معتمد",
+      "source": "https://www.bestbuy.com/product/google-play-10-gift-card/JJG34YKY9L",
+      "sources": {
+        "gplay-10": "https://www.bestbuy.com/product/google-play-10-gift-card/JJG34YKY9L",
+        "gplay-25": "https://www.bestbuy.com/product/google-play-25-gift-card/JJG34YKYRK",
+        "gplay-50": "https://www.bestbuy.com/product/google-play-50-gift-card/JJG34YKYQW"
+      },
+      "variants": {
+        "gplay-10": 10,
+        "gplay-25": 25,
+        "gplay-50": 50
+      },
+      "market": []
+    },
+    "apple-gift-card-us": {
+      "basis": "القيمة الاسمية لبطاقة Apple الأمريكية (الإلكترونية من 10$ إلى 2000$)",
+      "source": "https://www.apple.com/shop/buy-giftcard/giftcard",
+      "sources": {
+        "apple-10": "https://www.apple.com/shop/help/gifting"
+      },
+      "variants": {
+        "apple-10": 10,
+        "apple-25": 25,
+        "apple-50": 50,
+        "apple-100": 100
+      },
+      "market": []
+    },
+    "spotify-premium-us": {
+      "basis": "القيمة الاسمية لبطاقة Spotify الأمريكية كما تُباع لدى بائع تجزئة معتمد",
+      "source": "https://www.walmart.com/c/kp/spotify-card",
+      "sources": {
+        "spotify-10": "https://www.bestbuy.com/site/spotify-10-gift-card/6139017.p"
+      },
+      "variants": {
+        "spotify-10": 10,
+        "spotify-30": 30,
+        "spotify-60": 60
+      },
+      "market": []
+    },
+    "pubg-mobile-uc": {
+      "basis": "السعر الرسمي قبل الخصم على Midasbuy (متجر الشحن الرسمي من Tencent)، منطقة الولايات المتحدة",
+      "source": "https://www.midasbuy.com/midasbuy/us/buy/pubgm",
+      "variants": {
+        "uc-60": 0.99,
+        "uc-325": 4.99,
+        "uc-660": 9.99,
+        "uc-1800": 24.99,
+        "uc-3850": 49.99,
+        "uc-8100": 99.99
+      },
+      "market": [
+        {
+          "seller": "Serva",
+          "url": "https://serva-s.com/prices/pubg/",
+          "checkedAt": "2026-12-01",
+          "prices": {
+            "uc-60": 1.0,
+            "uc-325": 5.01,
+            "uc-660": 10.03,
+            "uc-1800": 25.35,
+            "uc-3850": 50.15,
+            "uc-8100": 100.3
+          }
+        }
+      ]
+    },
+    "gemini-pro": {
+      "basis": "Google AI Pro — السعر الرسمي في الولايات المتحدة",
+      "source": "https://gemini.google/subscriptions/",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "gemini-1m": 19.99
+      },
+      "market": []
+    },
+    "chatgpt-plus": {
+      "basis": "ChatGPT Plus — السعر الرسمي",
+      "source": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "chatgpt-1m": 20
+      },
+      "market": []
+    },
+    "claude-pro": {
+      "basis": "Claude Pro — السعر الرسمي (لا يشمل الضريبة)",
+      "source": "https://claude.com/pricing",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "claude-1m": 20,
+        "claude-12m": 200
+      },
+      "market": []
+    },
+    "grok-cursor": {
+      "basis": "The X Subscription (Grok + Cursor) — الأسعار الرسمية، آخر تحديث للصفحة 11 أكتوبر 2026",
+      "source": "https://docs.x.ai/x-subscription/pricing",
+      "checkedAt": "2026-12-01",
+      "variants": {
+        "x-plus-1m": 8,
+        "x-plus-12m": 80,
+        "x-premium-1m": 30,
+        "x-premium-12m": 300,
+        "x-super-1m": 100,
+        "x-super-12m": 1000
+      },
+      "market": []
+    },
+    "n8n-starter": {
+      "basis": "n8n Cloud Starter — 20€ شهرياً بالفوترة السنوية (240€/سنة)",
+      "source": "https://n8n.io/pricing/",
+      "checkedAt": "2026-12-01",
+      "currency": "EUR",
+      "variants": {
+        "n8n-starter-12m": 240
+      },
+      "market": []
+    },
+    "lovable-pro": {
+      "basis": "Lovable Pro — 100 رصيد شهري",
+      "source": "https://lovable.dev/pricing",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "lovable-pro-1m": 25
+      },
+      "market": []
+    },
+    "replit-core": {
+      "basis": "Replit Core — 20$ شهرياً أو 18$/شهر بالفوترة السنوية",
+      "source": "https://replit.com/pricing",
+      "checkedAt": "2026-12-01",
+      "variants": {
+        "replit-core-1m": 20,
+        "replit-core-12m": 216
+      },
+      "market": []
+    },
+    "bolt-pro": {
+      "basis": "Bolt.new Pro — بداية الخطة",
+      "source": "https://bolt.new/pricing",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "bolt-pro-1m": 25
+      },
+      "market": []
+    },
+    "supabase-pro": {
+      "basis": "Supabase Pro — رسوم الخطة الأساسية (الاستهلاك الإضافي غير مشمول)",
+      "source": "https://supabase.com/pricing",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "supabase-pro-1m": 25
+      },
+      "market": []
+    },
+    "openart": {
+      "basis": "OpenArt — السعر المرجعي الشهري الرسمي",
+      "source": "https://openart.ai/pricing",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "openart-starter-1m": 14,
+        "openart-plus-1m": 34,
+        "openart-pro-1m": 56,
+        "openart-wonder-1m": 240
+      },
+      "market": []
+    },
+    "higgsfield": {
+      "basis": "Higgsfield — الأسعار الرسمية باليورو (السنوي = السعر الشهري بالفوترة السنوية × 12)",
+      "source": "https://higgsfield.ai/pricing",
+      "checkedAt": "2026-12-01",
+      "currency": "EUR",
+      "variants": {
+        "higgs-plus-1m": 59,
+        "higgs-starter-12m": 228,
+        "higgs-plus-12m": 540,
+        "higgs-ultra-12m": 1080
+      },
+      "market": []
+    },
+    "coursera-plus": {
+      "basis": "Coursera Plus — السعر العادي بالدولار (دون العروض المؤقتة)",
+      "source": "https://www.coursera.org/courseraplus",
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "coursera-1m": 59,
+        "coursera-12m": 399
+      },
+      "market": []
+    },
+    "capcut-pro": {
+      "basis": "CapCut Pro — السعر المرجعي الرسمي بالدولار",
+      "source": "https://www.capcut.com/resource/capcut-standard-vs-pro",
+      "sources": {
+        "capcut-12m": "https://www.capcut.com/pricing?lang=fr-FR&store_region=FR"
+      },
+      "checkedAt": "2026-11-18 (تقرير reports/market-research-2026-11-18)",
+      "variants": {
+        "capcut-1m": 19.99,
+        "capcut-12m": 179.99
+      },
+      "market": []
+    },
+    "nordvpn": {
+      "basis": "NordVPN Basic — 14.99$ شهرياً، والسنة بسعر التجديد العادي 139.08$ (دون عرض الأشهر الإضافية)",
+      "source": "https://nordvpn.com/pricing/",
+      "checkedAt": "2026-12-01",
+      "variants": {
+        "nord-1m": 14.99,
+        "nord-12m": 139.08
+      },
+      "market": []
+    },
+    "expressvpn": {
+      "basis": "ExpressVPN Basic — سعر التجديد السنوي العادي 99.95$ (الصفحة لا تعرض خطة شهر واحد)",
+      "source": "https://www.expressvpn.com/pricing",
+      "checkedAt": "2026-12-01",
+      "variants": {
+        "express-12m": 99.95
+      },
+      "market": []
+    }
+  },
+  "skipped": [
+    {
+      "product": "Netflix",
+      "reason": "استبعده صاحب المشروع (Netflix غير متاحة في سوريا بحسب صفحتها الرسمية).",
+      "url": "https://help.netflix.com/en/node/14164"
+    },
+    {
+      "product": "Canva Pro / Teams",
+      "reason": "صفحة الأسعار الرسمية محجوبة بحماية Cloudflare، وخطة Teams استُبدلت بخطة Business بحسب مصادر ثانوية؛ لا سعر رسمي موثق.",
+      "url": "https://www.canva.com/pricing/"
+    },
+    {
+      "product": "Shahid VIP",
+      "reason": "لم أجد سعراً رسمياً بالدولار؛ عروض السوق السوري حسابات مشتركة (مستبعدة في المواصفات).",
+      "url": "https://sgc-game.com/subscriptions/"
+    },
+    {
+      "product": "Free Fire / Mobile Legends",
+      "reason": "لم أصل لقائمة الأسعار الرسمية من Garena أو Moonton؛ مصادر وسيطة فقط.",
+      "url": ""
+    },
+    {
+      "product": "Amazon / Razer Gold / PSN 100$ / Google Play 100$",
+      "reason": "لم تُقرأ صفحة مصدر تثبت الفئة أو سعرها.",
+      "url": ""
+    },
+    {
+      "product": "Muse AI",
+      "reason": "هوية الخدمة غير محسومة (عدة منتجات بهذا الاسم) ولا سعر رسمي مؤكد.",
+      "url": "https://muse.ai/"
+    },
+    {
+      "product": "Gamma Pro",
+      "reason": "صفحة الأسعار الرسمية لا تعرض المبالغ (محجوبة/ديناميكية)، والرقم المتاح من نسخة مفهرسة فقط.",
+      "url": "https://gamma.app/pricing"
+    },
+    {
+      "product": "Super Duolingo",
+      "reason": "Duolingo لا تنشر سعراً ثابتاً على الويب؛ السعر يظهر داخل التطبيق حسب الحساب.",
+      "url": "https://www.duolingo.com/super"
+    }
+  ],
+  "fx": {
+    "EURUSD": 1.0894,
+    "date": "2026-11-30",
+    "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+    "note": "سعر البنك المركزي الأوروبي المرجعي؛ يُستخدم فقط للمنتجات المسعّرة رسمياً باليورو."
+  }
+}

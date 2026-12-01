@@ -1,0 +1,38 @@
+{
+  "name": "edfaly-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ادفعلي · Edfaly — public Arabic storefront (static, GitHub Pages). Ordering via WhatsApp.",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "validate": "node scripts/validate-catalog.mjs",
+    "typecheck": "tsc --noEmit",
+    "sitemap": "node scripts/make-sitemap.mjs",
+    "prebuild": "npm run validate && npm run typecheck && npm run sitemap",
+    "build": "vite build && node scripts/postbuild-pages.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/readex-pro": "^5.2.5",
+    "@fontsource/ibm-plex-sans-arabic": "^5.2.5",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.2",
+    "vite": "^8.3.5"
+  }
+}
