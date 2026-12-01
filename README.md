@@ -12,7 +12,7 @@ dashboard in this repository.
 
 ```bash
 npm ci
-BASE_PATH=/edfaly/ npm run build   # use BASE_PATH=/ when served from a custom domain
+BASE_PATH=/ CNAME=edfaly.tech npm run build   # site is served at https://edfaly.tech
 ```
 
 Then publish the contents of `dist/` to the `gh-pages` branch.
